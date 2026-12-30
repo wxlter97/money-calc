@@ -1,7 +1,7 @@
 <script>
   let { titulo = null } = $props();
 
-  const PORTFOLIO_HOME_URL = 'https://home.wxlter.dev/';
+  const PORTFOLIO_HOME_URL = 'https://wxlter.dev/';
 </script>
 
 <header class="app-header">
